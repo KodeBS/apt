@@ -5,10 +5,10 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Debian packages published by KodeBS
-Date: Tue, 03 Nov 2026 02:04:57 UTC
+Date: Wed, 02 Dec 2026 09:50:33 UTC
 MD5Sum:
- ee6b029eb0b00e1ffd249609e9e60202             7469 main/binary-amd64/Packages
- 3203a07a67bfbf6daf2b29345085716c             1613 main/binary-amd64/Packages.gz
+ e5a60b20c931f8bb8a8bf117a5b0b05c             8194 main/binary-amd64/Packages
+ 649621d8b49b9158dea29d2ac46c39f2             1730 main/binary-amd64/Packages.gz
 SHA256:
- 7cc5fa08ff4980b07712922825256f37782e0486df4ee4e06cfe355bdb77c97c             7469 main/binary-amd64/Packages
- a5b3b6d3a19923aad6111a4d7b2934c2f6ddb0262b326e7f1d688fbf2d7d6e4c             1613 main/binary-amd64/Packages.gz
+ ec1cd568c2557e29e6d723a7c54a796761e46ce2f208f86bfa9c6a06c9865bbb             8194 main/binary-amd64/Packages
+ 037f2845d6a6611b7ad5e88874c41ad796d3141a83d1a3388c2d86a6b88df45b             1730 main/binary-amd64/Packages.gz
