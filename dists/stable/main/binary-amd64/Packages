@@ -249,3 +249,21 @@ Homepage: https://github.com/KodeBS/homelab
 Description: A lightweight Ubuntu desktop app for running one machine as a home server
 License: MIT
 
+Package: kodebs-homelab
+Version: 0.2.3-1
+Architecture: amd64
+Maintainer: KodeBS <contact@kodebs.com>
+Installed-Size: 60681
+Depends: libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, pkexec | policykit-1
+Recommends: smartmontools, ffmpeg, tesseract-ocr, tesseract-ocr-vie, tesseract-ocr-eng, zbar-tools
+Filename: pool/main/k/kodebs-homelab/kodebs-homelab_0.2.3-1_amd64.deb
+Size: 25965392
+MD5sum: d8c7350cd1aabff9f9e672d3708c0dcb
+SHA1: 4b0d2e03584a5d148232a9924928b315680e4522
+SHA256: c5cf3482d4deb1d8e6bdad0ee0890d88c8b04fc325e281809a00543e5a151c13
+Section: default
+Priority: extra
+Homepage: https://github.com/KodeBS/homelab
+Description: A lightweight Ubuntu desktop app for running one machine as a home server
+License: MIT
+
