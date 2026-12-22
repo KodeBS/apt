@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Debian packages published by KodeBS
-Date: Tue, 22 Dec 2026 08:05:55 UTC
+Date: Tue, 22 Dec 2026 08:11:56 UTC
 MD5Sum:
  2ecf1fdaeee47136ad4e807e1ffaca37            11819 main/binary-amd64/Packages
  ce6c053e55452f854bc3dd4f810d7960             2266 main/binary-amd64/Packages.gz
@@ -17,17 +17,17 @@ SHA256:
  493c6682f0ed987686b314f00f0c431d423d901713855b9b6a09b737da2ff7c0             2266 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE2hMxpKf3OOUwxPzIf/7DaRzDqS0FAmsqL2MACgkQf/7DaRzD
-qS03lxAAk31KofvFyqpE67NdHy/4A+o9xGUNbEmPFYtFvSFAFB3f/84KfMMEp7Ql
-I51tQhzDjDgR37dGEvuhN0YCCBSmsPTeE0Luhflwp0HDqPV0sYsrgOmJn5ZP4X5T
-em13xC2uWBD/nuocBscdzWRsksipCUR+gdUzJhHYhzOeuh3LucEXCAS6yLFQw2sc
-fnp45va2PrUnVq6jNMjdi9JG01LHjrL9AYPQPgwg3ICUmmwU7ywHfeZAZLBlC/A2
-oUwE7xMO1dW/A0gxJv3h+0DLuvlhSCuu+zPpbxh3JqFP7W0K9pk0gDha1AuSkEOA
-gLu30t01/JECaJq+PPkQNd9cZuybYHGp+nA2Sg3Zjd7VXquB4peJYiYDE4VCrGQI
-AMzNjhe9PyujrdU9D1r+hyS521FMcST4o/zRYmzcVpO9gaYBtgA2X8D/MJ173x5H
-tb6jsLy0lEaLNKdzp0534Nr+ADbYOor5xvBfQpCzKHlPpZIwyg8tJNxBZgGTAlro
-yUYBBcrbnM6ZOK6FWTXw/JjGAcP5qjEO+UigMk1hurgALcCVeakoAoN1P81w+NDZ
-V9jHl04zKqbDCiDIKEB6VuZuyuGuZ9XYy0zm7AfhHXBx/0R5sUgazIsXpY01yZ8O
-2M8mwgjl17o+vW1SABIU9xf4DF4MNpoK/GUy5oMYlPz63weAC7o=
-=LSoc
+iQIzBAEBCgAdFiEE2hMxpKf3OOUwxPzIf/7DaRzDqS0FAmsqMMwACgkQf/7DaRzD
+qS1ZcRAAhCWS6eWdxdRT9UKAZBVZS/GzetHXlCD8dZVVcpny7hvzARN0p0Y0DGZ3
+3vLNXWnerSdCLm6RpBDfpXKFt93Yfbj7RYmWuGla6JiOXsTWf6I1t/kV7cOITfB0
+c3uV7fdji143SbGKuN+6jvn+l7mG7dx2NdiDJ/3OvZEDH4U6R7GQxfzDAeyQ7P8c
+DOPkIW2VCl17gt5fCXRN89AHfa+52yw5zqHONCLpsnK3A3WXv6JsxupLvmu+yfZ+
+8QltsvWzS88DoEH7mZB+uLDKTX7W4b/nF1BjujOHPgdgUVoVtZKQhHMuA5eImJ8C
+SqyMlKzO2q89dmWiqJRVEqfnWhU6mwKpdxKGgdN9tAR0aqmZHdg1KbNawQHpEuzK
+cWoGqKPNZ8a3xNHTZ0bUHs5sitm4XZbkSK58dqhBYk/ydd4FhaGDszVvpTbV0nHi
+5dtijzkbW1rhl8zo6LmJ9woazTmCWWWUU6pMNMFsrE14ilBrdgc+MiV3wLARsb8X
+p68pfB04QGpyqkHaNisHYiRLlykbcDKowsT6nXZ5MEeSbIthRXjU33RcP87qWFWJ
+/Pv/vw9gcAD1LIkxwBRz10hNZelik/+SsJHOUJmV2dfBUrVNU5PbumJhNqbdYuyT
+VusizGo6NAGmRNxQZnDYRviWt6kdW4Z5Ul2HN5slhMGBy+U6EWY=
+=ziHD
 -----END PGP SIGNATURE-----
